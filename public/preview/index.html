@@ -1,0 +1,622 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Cup Ethiopian Restaurant — Authentic Ethiopian Cuisine & Coffee</title>
+<meta name="description" content="Experience the authentic taste of Ethiopia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          coffee: { 50:'#f7f5f0',100:'#ede8de',200:'#dccfc0',300:'#c6b09a',400:'#a98a6e',500:'#8a6a4f',600:'#6f5238',700:'#4a3825',800:'#3a2a1a',900:'#2d1f12' },
+          gold: { 400:'#e9a923',500:'#c8841a',600:'#a36414' },
+          olive: { 500:'#5e7029',600:'#4a5820' },
+        },
+        fontFamily: {
+          display: ['Playfair Display','Georgia','serif'],
+          body: ['Open Sans','system-ui','sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  body { font-family: 'Open Sans', system-ui, sans-serif; }
+  .font-display { font-family: 'Playfair Display', Georgia, serif; }
+  .glass { background: rgba(255,255,255,0.88); backdrop-filter: blur(20px) saturate(140%); -webkit-backdrop-filter: blur(20px) saturate(140%); }
+  .glass-dark { background: rgba(45,31,18,0.6); backdrop-filter: blur(20px); }
+  .gold-gradient { background: linear-gradient(135deg, #e9a923, #a36414); }
+  .text-gold-gradient { background: linear-gradient(135deg, #e9a923, #a36414); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .bg-grain { background-image: radial-gradient(rgba(74,56,37,0.025) 1px, transparent 1px); background-size: 24px 24px; }
+  html { scroll-behavior: smooth; }
+  ::selection { background-color: rgba(233,169,35,0.25); }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #ede8de; }
+  ::-webkit-scrollbar-thumb { background: rgba(74,56,37,0.3); border-radius: 999px; }
+  .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  @keyframes fade-up { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes bounce-slow { 0%,100% { transform:translateY(0); } 50% { transform:translateY(8px); } }
+  .animate-bounce-slow { animation: bounce-slow 2s ease-in-out infinite; }
+</style>
+</head>
+<body class="bg-stone-50 text-coffee-900 antialiased">
+
+
+  <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar" style="background:transparent;">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 py-3" id="nav-inner">
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="flex h-9 w-9 items-center justify-center rounded-full gold-gradient transition-transform group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg>
+        </div>
+        <div class="flex flex-col leading-none">
+          <span class="font-display text-base font-bold tracking-tight transition-colors duration-300" id="logo-text" style="color:white;">First Cup</span>
+          <span class="text-[9px] uppercase tracking-[0.2em] transition-colors duration-300" id="logo-sub" style="color:rgba(255,255,255,0.6);">Ethiopian</span>
+        </div>
+      </a>
+      <div class="hidden items-center gap-0.5 lg:flex" id="nav-links">
+        <a href="index.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white bg-coffee-800">Home</a><a href="order.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Order Online</a><a href="reservations.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Reservations</a><a href="catering.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Catering</a><a href="story.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Our Story</a><a href="contact.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Contact</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <button class="relative flex h-9 w-9 items-center justify-center rounded-full glass text-white transition-colors hover:bg-white/20" aria-label="Open cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </button>
+        <a href="order.html" class="hidden sm:flex items-center rounded-full bg-coffee-800 px-5 py-2 text-sm font-semibold text-white hover:bg-coffee-700 transition-all">Order Now</a>
+      </div>
+    </nav>
+  </header>
+  <script>
+    (function(){
+      var navbar = document.getElementById('navbar');
+      var navInner = document.getElementById('nav-inner');
+      var logoText = document.getElementById('logo-text');
+      var logoSub = document.getElementById('logo-sub');
+      var navLinks = document.getElementById('nav-links');
+      function onScroll(){
+        var scrolled = window.scrollY > 16;
+        if(scrolled){
+          navbar.style.background = 'rgba(255,255,255,0.88)';
+          navbar.style.backdropFilter = 'blur(20px) saturate(140%)';
+          navbar.style.boxShadow = 'none';
+          navInner.style.paddingTop = '0.375rem';
+          navInner.style.paddingBottom = '0.375rem';
+          if(logoText){ logoText.style.color = '#4a3825'; }
+          if(logoSub){ logoSub.style.color = '#8a6a4f'; }
+          if(navLinks){
+            navLinks.querySelectorAll('a').forEach(function(a){
+              if(a.classList.contains('bg-coffee-800')){ a.style.color='white'; a.style.background='#4a3825'; }
+              else { a.style.color = 'rgba(74,56,37,0.6)'; a.style.background='transparent'; }
+            });
+          }
+        } else {
+          navbar.style.background = 'transparent';
+          navbar.style.backdropFilter = 'none';
+          navInner.style.paddingTop = '0.75rem';
+          navInner.style.paddingBottom = '0.75rem';
+          if(logoText){ logoText.style.color = 'white'; }
+          if(logoSub){ logoSub.style.color = 'rgba(255,255,255,0.6)'; }
+          if(navLinks){
+            navLinks.querySelectorAll('a').forEach(function(a){
+              if(a.classList.contains('bg-coffee-800')){ a.style.color='white'; a.style.background='rgba(255,255,255,0.15)'; }
+              else { a.style.color = 'rgba(255,255,255,0.7)'; a.style.background='transparent'; }
+            });
+          }
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+  
+
+<section class="relative flex min-h-screen items-center justify-center overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="https://images.pexels.com/photos/17486827/pexels-photo-17486827.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Ethiopian feast" class="h-full w-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/85"></div>
+  </div>
+  <div class="relative z-10 mx-auto max-w-3xl px-4 py-32 text-center sm:px-6">
+    <h1 class="font-display text-4xl font-bold leading-tight text-white sm:text-6xl md:text-7xl">
+      Experience the Authentic<br><span class="text-gold-gradient">Taste of Ethiopia</span>
+    </h1>
+    <p class="mx-auto mt-5 max-w-xl text-base text-white/70 sm:text-lg">Traditional recipes, freshly prepared injera, and the legendary coffee ceremony.</p>
+    <div class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+      <a href="order.html" class="inline-flex items-center gap-2 rounded-full bg-coffee-800 px-8 py-3.5 text-base font-semibold text-white transition-all hover:bg-coffee-700">Order Online <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a href="reservations.html" class="inline-flex items-center gap-2 rounded-full border border-white/30 px-8 py-3.5 text-base font-semibold text-white transition-all hover:bg-white/10">Reserve a Table</a>
+    </div>
+  </div>
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2"><div class="flex h-9 w-5 items-start justify-center rounded-full border-2 border-white/40 p-1"><div class="h-1.5 w-0.5 animate-bounce-slow rounded-full bg-white/60"></div></div></div>
+</section>
+
+<section class="border-b bg-coffee-100/40 py-8">
+  <div class="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 sm:px-6 md:grid-cols-3 lg:grid-cols-6">
+    <div class="flex flex-col items-center gap-1.5 text-center"><span class="text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><p class="text-sm font-semibold text-coffee-800">5-Star Reviews</p><p class="text-xs text-coffee-400">Google Rated</p></div><div class="flex flex-col items-center gap-1.5 text-center"><span class="text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></span><p class="text-sm font-semibold text-coffee-800">Fresh Ingredients</p><p class="text-xs text-coffee-400">Daily Prepared</p></div><div class="flex flex-col items-center gap-1.5 text-center"><span class="text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span><p class="text-sm font-semibold text-coffee-800">Authentic</p><p class="text-xs text-coffee-400">Ethiopian Cuisine</p></div><div class="flex flex-col items-center gap-1.5 text-center"><span class="text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span><p class="text-sm font-semibold text-coffee-800">Family-Owned</p><p class="text-xs text-coffee-400">Since 2015</p></div><div class="flex flex-col items-center gap-1.5 text-center"><span class="text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.36 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span><p class="text-sm font-semibold text-coffee-800">Fast Delivery</p><p class="text-xs text-coffee-400">& Pickup</p></div><div class="flex flex-col items-center gap-1.5 text-center"><span class="text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></svg></span><p class="text-sm font-semibold text-coffee-800">Secure</p><p class="text-xs text-coffee-400">Online Ordering</p></div>
+  </div>
+</section>
+
+<section class="bg-grain py-20 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 text-center"><p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-gold-500">Chef's Selection</p><h2 class="font-display text-3xl font-bold text-coffee-800 sm:text-5xl">Signature Dishes</h2></div>
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/6811028/pexels-photo-6811028.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Sambusa" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Crispy pastry pockets filled with spiced lentils, onions, and herbs. A beloved Ethiopian street snack.</p>
+        <button onclick="alert('Sambusa added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Sambusa</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$6.50</span>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0.08s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/8108064/pexels-photo-8108064.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ful Medames" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Slow-cooked fava beans in olive oil with cumin, lemon, and a hard-boiled egg. Served with fresh bread.</p>
+        <button onclick="alert('Ful Medames added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Ful Medames</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$9.50</span>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0.16s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/17486836/pexels-photo-17486836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Doro Wat" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Ethiopia's national dish — slow-braised chicken legs in fiery berbere stew with hard-boiled eggs. Served on injera.</p>
+        <button onclick="alert('Doro Wat added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Doro Wat</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$18.50</span>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0.24s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/17486827/pexels-photo-17486827.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Beyaynetu Platter" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">A grand sampler platter of lentils, split peas, cabbage, potatoes, salad, and stews on a giant round of injera.</p>
+        <button onclick="alert('Beyaynetu Platter added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Beyaynetu Platter</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$22.00</span>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/6544373/pexels-photo-6544373.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Misir Wat" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Spiced red lentils simmered in berbere and garlic. A staple of every vegetarian platter.</p>
+        <button onclick="alert('Misir Wat added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Misir Wat</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$11.50</span>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0.08s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/6187575/pexels-photo-6187575.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Yekik Alicha" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Yellow split pea stew with turmeric, garlic, and ginger. Mild, creamy, and fully plant-based.</p>
+        <button onclick="alert('Yekik Alicha added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Yekik Alicha</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$10.75</span>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0.16s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/38519871/pexels-photo-38519871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Buna Coffee Ceremony" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Traditional Ethiopian coffee roasted, ground, and brewed before you. Served in three rounds with popcorn.</p>
+        <button onclick="alert('Buna Coffee Ceremony added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Buna Coffee Ceremony</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$8.00</span>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0.24s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/37648018/pexels-photo-37648018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Tibs Sizzling" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Tender cubed beef sauteed with onions, jalapenos, rosemary, and niter kibbeh. Served sizzling on injera.</p>
+        <button onclick="alert('Tibs Sizzling added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Tibs Sizzling</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$16.75</span>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl border bg-white transition-colors hover:border-coffee-700/30" style="animation: fade-up 0.4s ease-out 0s both;">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/9287032/pexels-photo-9287032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Shiro Wat" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Creamy chickpea flour stew slow-simmered with garlic, onion, and berbere. Comfort in a bowl.</p>
+        <button onclick="alert('Shiro Wat added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Cart
+        </button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Shiro Wat</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$13.50</span>
+    </div>
+  </div></div>
+    <div class="mt-10 text-center"><a href="order.html" class="inline-flex items-center gap-2 rounded-full border border-coffee-800 px-8 py-3 text-sm font-semibold text-coffee-800 transition-all hover:bg-coffee-800 hover:text-white">View Full Menu <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+  </div>
+</section>
+
+
+<section class="bg-coffee-800 py-20 text-white sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 text-center"><p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-gold-400">Customer Favorites</p><h2 class="font-display text-3xl font-bold sm:text-5xl">Most Popular Orders</h2></div>
+    <div class="no-scrollbar flex snap-x snap-mandatory gap-6 overflow-x-auto pb-2" id="popular-slider">
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/6811028/pexels-photo-6811028.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Sambusa" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Crispy pastry pockets filled with spiced lentils, onions, and herbs. A beloved Ethiopian street snack.</p>
+        <button onclick="alert('Sambusa added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Sambusa</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$6.50</span>
+    </div>
+  </div>
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/8108064/pexels-photo-8108064.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Ful Medames" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Slow-cooked fava beans in olive oil with cumin, lemon, and a hard-boiled egg. Served with fresh bread.</p>
+        <button onclick="alert('Ful Medames added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Ful Medames</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$9.50</span>
+    </div>
+  </div>
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/17486836/pexels-photo-17486836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Doro Wat" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Ethiopia's national dish — slow-braised chicken legs in fiery berbere stew with hard-boiled eggs. Served on injera.</p>
+        <button onclick="alert('Doro Wat added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Doro Wat</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$18.50</span>
+    </div>
+  </div>
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/17486827/pexels-photo-17486827.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Beyaynetu Platter" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">A grand sampler platter of lentils, split peas, cabbage, potatoes, salad, and stews on a giant round of injera.</p>
+        <button onclick="alert('Beyaynetu Platter added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Beyaynetu Platter</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$22.00</span>
+    </div>
+  </div>
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/6544373/pexels-photo-6544373.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Misir Wat" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Spiced red lentils simmered in berbere and garlic. A staple of every vegetarian platter.</p>
+        <button onclick="alert('Misir Wat added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Misir Wat</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$11.50</span>
+    </div>
+  </div>
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/6187575/pexels-photo-6187575.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Yekik Alicha" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Yellow split pea stew with turmeric, garlic, and ginger. Mild, creamy, and fully plant-based.</p>
+        <button onclick="alert('Yekik Alicha added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Yekik Alicha</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$10.75</span>
+    </div>
+  </div>
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/38519871/pexels-photo-38519871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Buna Coffee Ceremony" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Traditional Ethiopian coffee roasted, ground, and brewed before you. Served in three rounds with popcorn.</p>
+        <button onclick="alert('Buna Coffee Ceremony added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Buna Coffee Ceremony</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$8.00</span>
+    </div>
+  </div>
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/37081059/pexels-photo-37081059.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Yebeg Key Wat" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Slow-braised lamb in rich berbere stew with garlic, ginger, and cardamom. Deep, complex, and warming.</p>
+        <button onclick="alert('Yebeg Key Wat added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Yebeg Key Wat</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$21.50</span>
+    </div>
+  </div>
+  <div data-card class="group relative w-[280px] shrink-0 snap-start overflow-hidden rounded-2xl border bg-white sm:w-[320px]">
+    <div class="relative aspect-[4/3] overflow-hidden">
+      <img src="https://images.pexels.com/photos/37648018/pexels-photo-37648018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Tibs Sizzling" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div>
+      <div class="absolute inset-x-0 bottom-0 translate-y-full p-4 transition-transform duration-300 group-hover:translate-y-0">
+        <p class="mb-3 text-sm leading-relaxed text-white line-clamp-2">Tender cubed beef sauteed with onions, jalapenos, rosemary, and niter kibbeh. Served sizzling on injera.</p>
+        <button onclick="alert('Tibs Sizzling added to cart!')" class="flex w-full items-center justify-center gap-1.5 rounded-full bg-coffee-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> Add to Cart</button>
+      </div>
+    </div>
+    <div class="flex items-center justify-between p-4">
+      <h3 class="font-display text-base font-bold text-coffee-900">Tibs Sizzling</h3>
+      <span class="font-display text-lg font-bold text-coffee-800">$16.75</span>
+    </div>
+  </div></div>
+    <div class="mt-6 flex items-center justify-between">
+      <div class="flex gap-2">
+        <button onclick="scrollPopular('left')" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/5 text-white hover:bg-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button onclick="scrollPopular('right')" class="flex h-10 w-10 items-center justify-center rounded-full border border-white/20 bg-white/5 text-white hover:bg-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+      <a href="order.html" class="inline-flex items-center gap-2 text-sm font-semibold text-gold-400 hover:text-gold-500">View All <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="relative overflow-hidden py-20 sm:py-24">
+  <div class="absolute inset-0">
+    <img src="https://images.pexels.com/photos/38519871/pexels-photo-38519871.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="Coffee ceremony" class="h-full w-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/40"></div>
+  </div>
+  <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="max-w-lg">
+      <div class="mb-4 inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-sm text-white"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg></span> A Sacred Tradition</div>
+      <h2 class="font-display text-3xl font-bold text-white sm:text-5xl">The Ethiopian Coffee Ceremony</h2>
+      <p class="mt-5 text-lg text-white/70">Green beans roasted before you, ground by hand, and brewed in a clay jebena. Served in three rounds: Abol, Tona, and Baraka.</p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href="reservations.html" class="inline-flex items-center gap-2 rounded-full bg-coffee-800 px-6 py-3 text-sm font-semibold text-white hover:bg-coffee-700 transition-all">Book a Ceremony <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a href="order.html" class="inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-all">Order Coffee</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-grain py-20 sm:py-24">
+  <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2">
+    <div class="relative">
+      <div class="relative overflow-hidden rounded-2xl border">
+        <img src="https://images.pexels.com/photos/18765288/pexels-photo-18765288.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Restaurant interior" class="h-64 w-full object-cover sm:h-72">
+      </div>
+      <div class="absolute -bottom-5 -right-3 rounded-xl border bg-white p-4 sm:-right-5"><p class="font-display text-3xl font-bold text-coffee-800">10+</p><p class="text-xs text-coffee-400">Years of Hospitality</p></div>
+    </div>
+    <div>
+      <p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-gold-500">Our Story</p>
+      <h2 class="font-display text-3xl font-bold text-coffee-800 sm:text-4xl">From Addis Ababa to Your Table</h2>
+      <p class="mt-5 text-coffee-400">Our founder, Mama Almaz, left Addis Ababa carrying her grandmother's recipes and a clay coffee pot. Every dish honors that heritage — injera fermented for three days, berbere blended in-house, coffee roasted fresh daily.</p>
+      <div class="mt-8 grid grid-cols-3 gap-4">
+        <div><p class="font-display text-3xl font-bold text-coffee-800">50+</p><p class="text-xs text-coffee-400">Authentic Dishes</p></div>
+        <div><p class="font-display text-3xl font-bold text-coffee-800">100k+</p><p class="text-xs text-coffee-400">Meals Served</p></div>
+        <div><p class="font-display text-3xl font-bold text-coffee-800">4.9</p><p class="text-xs text-coffee-400">Google Rating</p></div>
+      </div>
+      <a href="story.html" class="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-coffee-800 hover:text-gold-500">Read Our Full Story <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="bg-coffee-100/30 py-20 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 text-center"><p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-gold-500">Why Choose Us</p><h2 class="font-display text-3xl font-bold text-coffee-800 sm:text-5xl">The First Cup Difference</h2></div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="group rounded-xl border bg-white p-6 transition-colors hover:border-coffee-700/30"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700 transition-colors group-hover:bg-coffee-800 group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div><h3 class="font-display text-base font-bold text-coffee-800">Authentic Recipes</h3><p class="mt-1.5 text-sm text-coffee-400">Prepared as in Ethiopian homes.</p></div><div class="group rounded-xl border bg-white p-6 transition-colors hover:border-coffee-700/30"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700 transition-colors group-hover:bg-coffee-800 group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></div><h3 class="font-display text-base font-bold text-coffee-800">Fresh Ingredients</h3><p class="mt-1.5 text-sm text-coffee-400">Spices blended in-house daily.</p></div><div class="group rounded-xl border bg-white p-6 transition-colors hover:border-coffee-700/30"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700 transition-colors group-hover:bg-coffee-800 group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3 class="font-display text-base font-bold text-coffee-800">Family Friendly</h3><p class="mt-1.5 text-sm text-coffee-400">Welcoming space for all ages.</p></div><div class="group rounded-xl border bg-white p-6 transition-colors hover:border-coffee-700/30"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700 transition-colors group-hover:bg-coffee-800 group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6"/></svg></div><h3 class="font-display text-base font-bold text-coffee-800">Vegan Options</h3><p class="mt-1.5 text-sm text-coffee-400">Rich plant-based traditions.</p></div><div class="group rounded-xl border bg-white p-6 transition-colors hover:border-coffee-700/30"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700 transition-colors group-hover:bg-coffee-800 group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.8 11.3 2 22l10.7-3.79"/><path d="M4 3h.01"/><path d="M22 8h.01"/><path d="M15 2h.01"/><path d="M22 20h.01"/><path d="m22 2-2.24.75a2.9 2.9 0 0 0-1.96 3.12c.1.86-.57 1.63-1.45 1.63h-.38c-.86 0-1.6.6-1.76 1.44L14 10"/><path d="m22 13-.82-.82c-.86-.86-2.26-.86-3.12 0-.86.86-2.26.86-3.12 0-.86-.86-.86-2.26 0-3.12.86-.86.86-2.26 0-3.12-.86-.86-2.26-.86-3.12 0L10 13"/><path d="M4 14 2.7 12.7a2.41 2.41 0 0 1 3.4-3.4l1.3 1.3"/></svg></div><h3 class="font-display text-base font-bold text-coffee-800">Catering</h3><p class="mt-1.5 text-sm text-coffee-400">We bring the feast to you.</p></div><div class="group rounded-xl border bg-white p-6 transition-colors hover:border-coffee-700/30"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700 transition-colors group-hover:bg-coffee-800 group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg></div><h3 class="font-display text-base font-bold text-coffee-800">Coffee Ceremony</h3><p class="mt-1.5 text-sm text-coffee-400">The full ritual, every weekend.</p></div><div class="group rounded-xl border bg-white p-6 transition-colors hover:border-coffee-700/30"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700 transition-colors group-hover:bg-coffee-800 group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.36 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></div><h3 class="font-display text-base font-bold text-coffee-800">Fast Delivery</h3><p class="mt-1.5 text-sm text-coffee-400">Hot and fresh to your door.</p></div><div class="group rounded-xl border bg-white p-6 transition-colors hover:border-coffee-700/30"><div class="mb-4 flex h-11 w-11 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700 transition-colors group-hover:bg-coffee-800 group-hover:text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2 2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></svg></div><h3 class="font-display text-base font-bold text-coffee-800">Easy Pickup</h3><p class="mt-1.5 text-sm text-coffee-400">Order ahead, skip the wait.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-grain py-20 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 text-center"><div class="mb-2 flex items-center justify-center gap-1 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><h2 class="font-display text-3xl font-bold text-coffee-800 sm:text-5xl">Loved by Our Community</h2></div>
+    <div class="mx-auto max-w-2xl">
+      <div class="relative rounded-2xl border bg-white p-8 sm:p-12" id="testimonial-card">
+        <div class="testimonial  text-center"><div class="mb-4 flex justify-center gap-1"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span></div><p class="font-display text-lg leading-relaxed text-coffee-900 sm:text-xl">"The Doro Wat is the best I've had outside of Addis Ababa. The coffee ceremony is an experience you cannot miss. This place feels like home."</p><div class="mt-6 flex flex-col items-center gap-1"><div class="flex h-11 w-11 items-center justify-center rounded-full bg-coffee-800 text-white font-display text-base font-bold">S</div><p class="font-semibold text-coffee-900">Sarah M.</p><p class="text-xs text-coffee-400">Google Review</p></div></div><div class="testimonial hidden text-center"><div class="mb-4 flex justify-center gap-1"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span></div><p class="font-display text-lg leading-relaxed text-coffee-900 sm:text-xl">"Authentic flavors, warm hospitality, and the injera is perfectly fermented. First Cup has become our family's go-to for every celebration."</p><div class="mt-6 flex flex-col items-center gap-1"><div class="flex h-11 w-11 items-center justify-center rounded-full bg-coffee-800 text-white font-display text-base font-bold">D</div><p class="font-semibold text-coffee-900">Daniel K.</p><p class="text-xs text-coffee-400">Google Review</p></div></div><div class="testimonial hidden text-center"><div class="mb-4 flex justify-center gap-1"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span></div><p class="font-display text-lg leading-relaxed text-coffee-900 sm:text-xl">"As a vegan, I was blown away by the variety. The Yekik Alicha and Misir Wat are incredible. You can taste the love in every bite."</p><div class="mt-6 flex flex-col items-center gap-1"><div class="flex h-11 w-11 items-center justify-center rounded-full bg-coffee-800 text-white font-display text-base font-bold">A</div><p class="font-semibold text-coffee-900">Amina T.</p><p class="text-xs text-coffee-400">Google Review</p></div></div><div class="testimonial hidden text-center"><div class="mb-4 flex justify-center gap-1"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span></div><p class="font-display text-lg leading-relaxed text-coffee-900 sm:text-xl">"We ordered the Beyaynetu Platter for a dinner party and everyone was speechless. Generous portions, stunning presentation, unforgettable flavors."</p><div class="mt-6 flex flex-col items-center gap-1"><div class="flex h-11 w-11 items-center justify-center rounded-full bg-coffee-800 text-white font-display text-base font-bold">M</div><p class="font-semibold text-coffee-900">Michael R.</p><p class="text-xs text-coffee-400">Google Review</p></div></div><div class="testimonial hidden text-center"><div class="mb-4 flex justify-center gap-1"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span></div><p class="font-display text-lg leading-relaxed text-coffee-900 sm:text-xl">"The coffee ceremony transported me back to my grandmother's kitchen. The aroma, the popcorn, the three rounds — pure magic."</p><div class="mt-6 flex flex-col items-center gap-1"><div class="flex h-11 w-11 items-center justify-center rounded-full bg-coffee-800 text-white font-display text-base font-bold">H</div><p class="font-semibold text-coffee-900">Hanna G.</p><p class="text-xs text-coffee-400">Google Review</p></div></div><div class="testimonial hidden text-center"><div class="mb-4 flex justify-center gap-1"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span></div><p class="font-display text-lg leading-relaxed text-coffee-900 sm:text-xl">"Great food and friendly service. The Tibs came out sizzling and the spices were perfectly balanced. Will definitely be back."</p><div class="mt-6 flex flex-col items-center gap-1"><div class="flex h-11 w-11 items-center justify-center rounded-full bg-coffee-800 text-white font-display text-base font-bold">J</div><p class="font-semibold text-coffee-900">James O.</p><p class="text-xs text-coffee-400">Google Review</p></div></div><div class="testimonial hidden text-center"><div class="mb-4 flex justify-center gap-1"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span></div><p class="font-display text-lg leading-relaxed text-coffee-900 sm:text-xl">"We booked the coffee ceremony for our anniversary and it was the highlight of our evening. Such a beautiful, intimate experience."</p><div class="mt-6 flex flex-col items-center gap-1"><div class="flex h-11 w-11 items-center justify-center rounded-full bg-coffee-800 text-white font-display text-base font-bold">L</div><p class="font-semibold text-coffee-900">Lily B.</p><p class="text-xs text-coffee-400">Google Review</p></div></div><div class="testimonial hidden text-center"><div class="mb-4 flex justify-center gap-1"><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span></div><p class="font-display text-lg leading-relaxed text-coffee-900 sm:text-xl">"Finally, authentic Ethiopian food done right. The kitfo was prepared perfectly and the gomen was exactly like my mother makes."</p><div class="mt-6 flex flex-col items-center gap-1"><div class="flex h-11 w-11 items-center justify-center rounded-full bg-coffee-800 text-white font-display text-base font-bold">Y</div><p class="font-semibold text-coffee-900">Yonas A.</p><p class="text-xs text-coffee-400">Google Review</p></div></div>
+      </div>
+      <div class="mt-6 flex items-center justify-center gap-3">
+        <button onclick="prevT()" class="flex h-9 w-9 items-center justify-center rounded-full border border-coffee-200 bg-white text-coffee-700 hover:bg-coffee-100"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+        <div class="flex gap-1.5" id="t-dots"><button onclick="goT(0)" class="h-2 rounded-full transition-all w-6 bg-gold-400" data-dot="0"></button><button onclick="goT(1)" class="h-2 rounded-full transition-all w-2 bg-coffee-300" data-dot="1"></button><button onclick="goT(2)" class="h-2 rounded-full transition-all w-2 bg-coffee-300" data-dot="2"></button><button onclick="goT(3)" class="h-2 rounded-full transition-all w-2 bg-coffee-300" data-dot="3"></button><button onclick="goT(4)" class="h-2 rounded-full transition-all w-2 bg-coffee-300" data-dot="4"></button><button onclick="goT(5)" class="h-2 rounded-full transition-all w-2 bg-coffee-300" data-dot="5"></button><button onclick="goT(6)" class="h-2 rounded-full transition-all w-2 bg-coffee-300" data-dot="6"></button><button onclick="goT(7)" class="h-2 rounded-full transition-all w-2 bg-coffee-300" data-dot="7"></button></div>
+        <button onclick="nextT()" class="flex h-9 w-9 items-center justify-center rounded-full border border-coffee-200 bg-white text-coffee-700 hover:bg-coffee-100"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-coffee-100/30 py-20 sm:py-24">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="mb-10 text-center"><p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-gold-500">Moments at First Cup</p><h2 class="font-display text-3xl font-bold text-coffee-800 sm:text-5xl">A Feast for the Eyes</h2></div>
+    <div class="columns-2 gap-4 sm:columns-3 lg:columns-4 [&>*]:mb-4">
+      <div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0s both;"><img src="https://images.pexels.com/photos/17486836/pexels-photo-17486836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Doro Wat on injera" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Doro Wat on injera</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.05s both;"><img src="https://images.pexels.com/photos/17486827/pexels-photo-17486827.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Beyaynetu platter" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Beyaynetu platter</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.1s both;"><img src="https://images.pexels.com/photos/37648018/pexels-photo-37648018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Sizzling tibs" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Sizzling tibs</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.15000000000000002s both;"><img src="https://images.pexels.com/photos/38519871/pexels-photo-38519871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Coffee ceremony" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Coffee ceremony</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0s both;"><img src="https://images.pexels.com/photos/6742970/pexels-photo-6742970.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Roasting beans" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Roasting beans</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.05s both;"><img src="https://images.pexels.com/photos/18765288/pexels-photo-18765288.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Our dining room" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Our dining room</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.1s both;"><img src="https://images.pexels.com/photos/2387675/pexels-photo-2387675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Evening ambiance" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Evening ambiance</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.15000000000000002s both;"><img src="https://images.pexels.com/photos/30937097/pexels-photo-30937097.png?auto=compress&cs=tinysrgb&h=650&w=940" alt="Spiced tea" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Spiced tea</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0s both;"><img src="https://images.pexels.com/photos/9287032/pexels-photo-9287032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Shiro wat" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Shiro wat</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.05s both;"><img src="https://images.pexels.com/photos/6544373/pexels-photo-6544373.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Vegan dahl bowl" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Vegan dahl bowl</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.1s both;"><img src="https://images.pexels.com/photos/33101739/pexels-photo-33101739.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="In the kitchen" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">In the kitchen</p></div><div class="group relative overflow-hidden rounded-xl border border-coffee-200 cursor-pointer break-inside-avoid" style="animation: fade-up 0.3s ease-out 0.15000000000000002s both;"><img src="https://images.pexels.com/photos/17486824/pexels-photo-17486824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Vegetable sides" loading="lazy" class="w-full object-cover transition-transform duration-500 group-hover:scale-105"><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"></div><p class="absolute bottom-3 left-3 right-3 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">Vegetable sides</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-grain py-20 sm:py-24">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <div class="mb-10 text-center"><p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-gold-500">Got Questions?</p><h2 class="font-display text-3xl font-bold text-coffee-800 sm:text-5xl">Frequently Asked Questions</h2></div>
+    <div class="space-y-3">
+      <div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(0)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Delivery</span><h3 class="font-display text-base font-bold text-coffee-800">Do you offer delivery?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-0"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-0">Yes! We deliver within a 5-mile radius. Orders over $50 qualify for free delivery. Typical time is 30–45 minutes.</div></div><div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(1)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Pickup</span><h3 class="font-display text-base font-bold text-coffee-800">How does pickup work?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-1"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-1">Order online, select pickup, and choose your time. We will text you when your order is ready.</div></div><div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(2)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Reservations</span><h3 class="font-display text-base font-bold text-coffee-800">Can I reserve a table?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-2"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-2">Book online through our Reservations page. Parties up to 12. For larger groups, use our Catering inquiry.</div></div><div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(3)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Catering</span><h3 class="font-display text-base font-bold text-coffee-800">Do you cater events?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-3"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-3">Yes! Corporate lunches, weddings, parties. Customizable menus and coffee ceremonies. Submit an inquiry for a quote.</div></div><div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(4)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Vegan</span><h3 class="font-display text-base font-bold text-coffee-800">Are there vegan options?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-4"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-4">Ethiopian cuisine has a rich tradition of vegan fasting dishes. Many fully plant-based options available.</div></div><div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(5)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Gluten Free</span><h3 class="font-display text-base font-bold text-coffee-800">Is the food gluten-free?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-5"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-5">Our injera is 100% teff flour, naturally gluten-free. Most stews are GF as well. Look for the GF badge.</div></div><div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(6)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Coffee</span><h3 class="font-display text-base font-bold text-coffee-800">What is the coffee ceremony?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-6"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-6">Green beans roasted, ground, and brewed before you. Served in three rounds over 45 minutes. Every weekend.</div></div><div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(7)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Parking</span><h3 class="font-display text-base font-bold text-coffee-800">Is parking available?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-7"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-7">Yes, free parking lot adjacent to the restaurant with 20 spaces. Street parking also available.</div></div><div class="overflow-hidden rounded-2xl border bg-white"><button onclick="toggleFaq(8)" class="flex w-full items-center justify-between gap-4 p-5 text-left"><div class="flex items-center gap-3"><span class="rounded-full bg-coffee-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-coffee-800">Payment</span><h3 class="font-display text-base font-bold text-coffee-800">What payment methods do you accept?</h3></div><span class="text-coffee-400 transition-transform" id="faq-icon-8"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span></button><div class="hidden px-5 pb-5 text-sm leading-relaxed text-coffee-400" id="faq-content-8">All major credit cards, Apple Pay, Google Pay, cash, and First Cup gift cards.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="relative overflow-hidden bg-coffee-800 py-20 text-white">
+  <div class="absolute inset-0 bg-grain opacity-20"></div>
+  <div class="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
+    <h2 class="font-display text-3xl font-bold sm:text-5xl">Ready to Taste Ethiopia?</h2>
+    <p class="mx-auto mt-4 max-w-lg text-white/60">Order online, book a table, or plan your next event with us.</p>
+    <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+      <a href="order.html" class="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 text-base font-semibold text-coffee-800 hover:bg-white/90 transition-all">Order Online <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a href="reservations.html" class="inline-flex items-center gap-2 rounded-full border border-white/30 px-8 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition-all">Reserve a Table</a>
+    </div>
+  </div>
+</section>
+
+<section class="bg-grain py-16">
+  <div class="mx-auto grid max-w-7xl gap-4 px-4 sm:px-6 md:grid-cols-3">
+    <div class="flex items-start gap-4 rounded-xl border bg-white p-6"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h3 class="font-display font-bold text-coffee-800">Visit Us</h3><p class="text-sm text-coffee-400">1247 Washington Ave, Minneapolis, MN 55401</p></div></div><div class="flex items-start gap-4 rounded-xl border bg-white p-6"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></div><div><h3 class="font-display font-bold text-coffee-800">Call Us</h3><p class="text-sm text-coffee-400">(612) 555-0148</p></div></div><div class="flex items-start gap-4 rounded-xl border bg-white p-6"><div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><h3 class="font-display font-bold text-coffee-800">Hours</h3><p class="text-sm text-coffee-400">Mon–Sun: 11am–10pm</p></div></div>
+  </div>
+</section>
+
+
+  <footer class="relative overflow-hidden bg-coffee-800 text-white">
+    <div class="absolute inset-0 bg-grain opacity-20"></div>
+    <div class="relative border-b border-white/10">
+      <div class="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-2 md:items-center">
+        <div>
+          <h3 class="font-display text-2xl font-bold md:text-3xl">Join the First Cup Family</h3>
+          <p class="mt-2 text-white/70">Exclusive offers, new dishes, and coffee ceremony invitations.</p>
+        </div>
+        <form class="flex gap-3" onsubmit="event.preventDefault(); this.querySelector('input').value=''; alert('Subscribed!');">
+          <input type="email" placeholder="your@email.com" required class="flex-1 rounded-md border border-white/20 bg-white/5 px-3 py-2 text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-gold-400">
+          <button type="submit" class="shrink-0 rounded-full bg-white px-5 py-2 font-semibold text-coffee-800 hover:bg-white/90 transition-all">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="relative mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <div class="flex h-9 w-9 items-center justify-center rounded-full gold-gradient">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4a3825" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg>
+          </div>
+          <div class="flex flex-col leading-none"><span class="font-display text-base font-bold">First Cup</span><span class="text-[9px] uppercase tracking-[0.2em] text-white/50">Ethiopian</span></div>
+        </div>
+        <p class="mt-4 text-sm text-white/60">Bringing the warmth, hospitality, and bold flavors of Ethiopia to your table.</p>
+      </div>
+      <div>
+        <h4 class="font-display text-sm font-bold uppercase tracking-wider text-gold-400">Explore</h4>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="order.html" class="text-white/60 hover:text-gold-400">Order Online</a></li>
+          <li><a href="reservations.html" class="text-white/60 hover:text-gold-400">Reservations</a></li>
+          <li><a href="catering.html" class="text-white/60 hover:text-gold-400">Catering & Events</a></li>
+          <li><a href="story.html" class="text-white/60 hover:text-gold-400">Our Story</a></li>
+          <li><a href="track.html" class="text-white/60 hover:text-gold-400">Track Your Order</a></li>
+          <li><a href="contact.html" class="text-white/60 hover:text-gold-400">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-sm font-bold uppercase tracking-wider text-gold-400">Visit Us</h4>
+        <ul class="mt-4 space-y-3 text-sm text-white/60">
+          <li class="flex items-start gap-2.5"><span class="mt-0.5 shrink-0 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span> 1247 Washington Ave, Minneapolis, MN 55401</li>
+          <li class="flex items-center gap-2.5"><span class="shrink-0 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span> <a href="tel:+16125550148" class="hover:text-gold-400">(612) 555-0148</a></li>
+          <li class="flex items-center gap-2.5"><span class="shrink-0 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span> <a href="mailto:hello@firstcupethiopian.com" class="hover:text-gold-400">hello@firstcupethiopian.com</a></li>
+          <li class="flex items-start gap-2.5"><span class="mt-0.5 shrink-0 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span> <span>Mon–Thu: 11am–9pm<br>Fri–Sat: 11am–10pm<br>Sun: 10am–8pm</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-sm font-bold uppercase tracking-wider text-gold-400">Information</h4>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Privacy Policy</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Terms of Service</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Accessibility</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Careers</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Gift Cards</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Rewards Program</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="relative border-t border-white/10">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-white/40 sm:flex-row sm:px-6">
+        <p>© 2026 First Cup Ethiopian Restaurant. All rights reserved.</p>
+        <p>Crafted with warmth, served with hospitality.</p>
+      </div>
+    </div>
+  </footer>
+  
+
+<script>
+  function scrollPopular(dir){var el=document.getElementById('popular-slider');var w=el.querySelector('[data-card]')?.clientWidth||320;el.scrollBy({left:dir==='left'?-(w+24):w+24,behavior:'smooth'});}
+  var tI=0;var tItems=document.querySelectorAll('.testimonial');var tDots=document.querySelectorAll('[data-dot]');
+  function showT(i){tItems.forEach(function(el,idx){el.classList.toggle('hidden',idx!==i);});tDots.forEach(function(d,idx){d.className='h-2 rounded-full transition-all '+(idx===i?'w-6 bg-gold-400':'w-2 bg-coffee-300');});tI=i;}
+  function nextT(){showT((tI+1)%tItems.length);}function prevT(){showT((tI-1+tItems.length)%tItems.length);}function goT(i){showT(i);}
+  setInterval(nextT,6000);
+  function toggleFaq(i){var c=document.getElementById('faq-content-'+i);var ic=document.getElementById('faq-icon-'+i);c.classList.toggle('hidden');ic.style.transform=c.classList.contains('hidden')?'rotate(0deg)':'rotate(90deg)';}
+</script>
+</body></html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Cup Ethiopian — UI Refinement Summary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          coffee: { 50:'#f7f5f0',100:'#ede8de',200:'#dccfc0',300:'#c6b09a',400:'#a98a6e',500:'#8a6a4f',600:'#6f5238',700:'#4a3825',800:'#3a2a1a',900:'#2d1f12' },
+          gold: { 400:'#e9a923',500:'#c8841a',600:'#a36414' },
+        },
+        fontFamily: {
+          display: ['Playfair Display','Georgia','serif'],
+          body: ['Open Sans','system-ui','sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  body { font-family: 'Open Sans', system-ui, sans-serif; }
+  .font-display { font-family: 'Playfair Display', Georgia, serif; }
+  .bg-grain { background-image: radial-gradient(rgba(74,56,37,0.025) 1px, transparent 1px); background-size: 24px 24px; }
+  .gold-gradient { background: linear-gradient(135deg, #e9a923, #a36414); }
+  .text-gold-gradient { background: linear-gradient(135deg, #e9a923, #a36414); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+</style>
+</head>
+<body class="bg-stone-50 text-coffee-900 antialiased">
+
+<!-- Hero -->
+<header class="relative overflow-hidden bg-coffee-800 py-20 text-white">
+  <div class="absolute inset-0 bg-grain opacity-20"></div>
+  <div class="relative mx-auto max-w-4xl px-4 text-center sm:px-6">
+    <div class="mb-4 inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-sm" style="background:rgba(255,255,255,0.1); backdrop-filter:blur(20px);">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e9a923" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg>
+      <span>UI/UX Refinement Summary</span>
+    </div>
+    <h1 class="font-display text-4xl font-bold sm:text-6xl">First Cup Ethiopian</h1>
+    <p class="mx-auto mt-4 max-w-2xl text-lg text-white/70">A complete overview of every visual and interaction improvement applied across the website.</p>
+  </div>
+</header>
+
+<main class="mx-auto max-w-5xl px-4 py-16 sm:px-6">
+
+  <!-- Typography -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" x2="15" y1="20" y2="20"/><line x1="12" x2="12" y1="4" y2="20"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Typography</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div class="rounded-xl border bg-white p-5">
+        <h3 class="font-display text-base font-bold text-coffee-800">New Font Pairing</h3>
+        <p class="mt-1.5 text-sm text-coffee-400">Switched to <strong>Open Sans</strong> for body text and <strong>Playfair Display</strong> for headings — a premium, readable combination.</p>
+      </div>
+      <div class="rounded-xl border bg-white p-5">
+        <h3 class="font-display text-base font-bold text-coffee-800">Reduced Text</h3>
+        <p class="mt-1.5 text-sm text-coffee-400">Every section now has only a title, one short supporting sentence, and a CTA where appropriate. Long paragraphs removed.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Navigation -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Navigation Bar</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Slimmer Profile</h3><p class="mt-1.5 text-sm text-coffee-400">Reduced vertical padding for a more compact, modern navbar.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">More Opaque Background</h3><p class="mt-1.5 text-sm text-coffee-400">Glass blur effect with higher opacity on scroll for better readability.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Dark Active State</h3><p class="mt-1.5 text-sm text-coffee-400">Active nav item uses deep coffee background instead of white. No white background anywhere.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">No Shadows</h3><p class="mt-1.5 text-sm text-coffee-400">Removed all navbar shadows for a cleaner, flatter look.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Better Spacing</h3><p class="mt-1.5 text-sm text-coffee-400">Improved spacing between navigation items with rounded pill style.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Sticky Behavior</h3><p class="mt-1.5 text-sm text-coffee-400">Sticky navigation preserved. Logo text adapts from white to dark on scroll.</p></div>
+    </div>
+  </section>
+
+  <!-- Hero -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 6 4 14-6-4-6 4-6-4-4 4 4-14"/><path d="M14 6h4"/><circle cx="16" cy="16" r="2"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Hero Section</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Dark Overlay</h3><p class="mt-1.5 text-sm text-coffee-400">Added a dark gradient overlay over the hero image for improved text readability.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Cleaner CTAs</h3><p class="mt-1.5 text-sm text-coffee-400">Premium button styling — dark primary, outlined secondary. Reduced text to one concise sentence.</p></div>
+    </div>
+  </section>
+
+  <!-- Cards -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><line x1="9" x2="15" y1="3" y2="3"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Cards (All Types)</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">No Shadows</h3><p class="mt-1.5 text-sm text-coffee-400">All card shadows removed, including Shadcn defaults. Cards differentiated by borders only.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Subtle Rounded Corners</h3><p class="mt-1.5 text-sm text-coffee-400">Consistent rounded corners (0.75rem radius) across all card types.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Minimal Hover</h3><p class="mt-1.5 text-sm text-coffee-400">Only border color transitions on hover — no floating or shadow effects.</p></div>
+    </div>
+  </section>
+
+  <!-- Food Cards -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Food Cards</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Simplified Display</h3><p class="mt-1.5 text-sm text-coffee-400">Shows only food image, name, and price. Removed "Best Seller" labels, "Order Now" buttons, and all badges.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Hover Reveal</h3><p class="mt-1.5 text-sm text-coffee-400">Description and "Add to Cart" button slide up on hover with a dark gradient overlay.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">High-Quality Images</h3><p class="mt-1.5 text-sm text-coffee-400">Consistent 4:3 aspect ratio with smooth zoom on hover. Dark overlay behind any text on images.</p></div>
+    </div>
+  </section>
+
+  <!-- Popular Foods -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Popular Foods Section</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Slider Conversion</h3><p class="mt-1.5 text-sm text-coffee-400">Converted from static grid to a horizontal slider with snap scrolling.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Prev / Next Controls</h3><p class="mt-1.5 text-sm text-coffee-400">Arrow buttons for manual navigation. Supports touch swipe on mobile.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">View All Button</h3><p class="mt-1.5 text-sm text-coffee-400">Links to the full menu. All "Best Seller" indicators removed.</p></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Testimonials</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Bordered Cards</h3><p class="mt-1.5 text-sm text-coffee-400">Shadows removed. Clean bordered card with centered layout.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Auto-Slide</h3><p class="mt-1.5 text-sm text-coffee-400">Subtle automatic slide every 6 seconds with smooth fade transitions.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Dot Indicators</h3><p class="mt-1.5 text-sm text-coffee-400">Clickable dot navigation with prev/next arrows. Improved spacing.</p></div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Gallery</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Masonry Layout</h3><p class="mt-1.5 text-sm text-coffee-400">Responsive masonry grid using CSS columns for a dynamic, organic feel.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Hover Animations</h3><p class="mt-1.5 text-sm text-coffee-400">Image zoom on hover with dark gradient overlay revealing captions.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Lightbox Preview</h3><p class="mt-1.5 text-sm text-coffee-400">Click any image to open a full-screen lightbox with navigation.</p></div>
+    </div>
+  </section>
+
+  <!-- Buttons -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="6"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Buttons</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div class="rounded-xl border bg-white p-5">
+        <h3 class="font-display text-sm font-bold text-coffee-800">Primary Button</h3>
+        <p class="mt-1.5 text-sm text-coffee-400">Dark coffee background with light text. Consistent height and padding.</p>
+        <div class="mt-3"><button class="rounded-full bg-coffee-800 px-6 py-2.5 text-sm font-semibold text-white hover:bg-coffee-700 transition-all">Primary Example</button></div>
+      </div>
+      <div class="rounded-xl border bg-white p-5">
+        <h3 class="font-display text-sm font-bold text-coffee-800">Secondary Button</h3>
+        <p class="mt-1.5 text-sm text-coffee-400">Outline style with border. Same height and padding as primary.</p>
+        <div class="mt-3"><button class="rounded-full border border-coffee-800 px-6 py-2.5 text-sm font-semibold text-coffee-800 hover:bg-coffee-800 hover:text-white transition-all">Secondary Example</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shadows & Icons -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Shadows &amp; Icons</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Shadows Removed</h3><p class="mt-1.5 text-sm text-coffee-400">Removed across the entire app except dialogs, dropdowns, and popovers. Borders, spacing, and contrast used instead.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">All Emojis Removed</h3><p class="mt-1.5 text-sm text-coffee-400">Every emoji across all pages replaced with consistent Lucide React icons.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">One Icon Library</h3><p class="mt-1.5 text-sm text-coffee-400">Unified to Lucide React throughout. No mixed icon libraries.</p></div>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Our Story Section</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Reduced Image Height</h3><p class="mt-1.5 text-sm text-coffee-400">Image height reduced from full-screen to a balanced 64–72rem for better visual proportion.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Better Balance</h3><p class="mt-1.5 text-sm text-coffee-400">Improved text-to-image ratio with more whitespace and a floating stats badge.</p></div>
+    </div>
+  </section>
+
+  <!-- Spacing & Layout -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v16"/><path d="M19 4v16"/><path d="M5 8h14"/><path d="M5 16h14"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Spacing &amp; Layout</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">8px Spacing System</h3><p class="mt-1.5 text-sm text-coffee-400">Consistent spacing multiples of 8px throughout for visual rhythm.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Section Focus</h3><p class="mt-1.5 text-sm text-coffee-400">Each section serves one purpose. Increased whitespace between sections.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Consistent Width</h3><p class="mt-1.5 text-sm text-coffee-400">Max-width container (7xl) maintained across all sections for alignment.</p></div>
+    </div>
+  </section>
+
+  <!-- Animations -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Motion &amp; Animation</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Fade In &amp; Slide Up</h3><p class="mt-1.5 text-sm text-coffee-400">Cards and sections animate in on scroll using Framer Motion's whileInView.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Image Zoom</h3><p class="mt-1.5 text-sm text-coffee-400">Food and gallery images scale subtly on hover for a premium feel.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Button &amp; Card Hover</h3><p class="mt-1.5 text-sm text-coffee-400">Smooth color and transform transitions. Subtle, professional, not excessive.</p></div>
+    </div>
+  </section>
+
+  <!-- Accessibility & Responsive -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Accessibility &amp; Responsive</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Color Contrast</h3><p class="mt-1.5 text-sm text-coffee-400">Proper contrast ratios maintained on all background colors, including transition states.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Semantic HTML</h3><p class="mt-1.5 text-sm text-coffee-400">Proper heading hierarchy, landmark elements, and accessible labels on all interactive elements.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Fully Responsive</h3><p class="mt-1.5 text-sm text-coffee-400">Optimized layouts for desktop, laptop, tablet, and mobile breakpoints.</p></div>
+    </div>
+  </section>
+
+  <!-- Performance -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Performance</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Lazy Images</h3><p class="mt-1.5 text-sm text-coffee-400">All images use lazy loading for faster initial page load.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Optimized Fonts</h3><p class="mt-1.5 text-sm text-coffee-400">Google Fonts with display:swap for no flash of invisible text.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Reduced Bundle</h3><p class="mt-1.5 text-sm text-coffee-400">First Load JS kept under 200KB per page. Shared chunk of 79KB.</p></div>
+      <div class="rounded-xl border bg-white p-5"><h3 class="font-display text-sm font-bold text-coffee-800">Smooth Animations</h3><p class="mt-1.5 text-sm text-coffee-400">GPU-accelerated transforms only. No layout-thrashing properties.</p></div>
+    </div>
+  </section>
+
+  <!-- What Was NOT Changed -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Preserved (Not Modified)</h2>
+    </div>
+    <div class="rounded-xl border bg-white p-6">
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Business logic</p>
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> APIs &amp; database</p>
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Backend functionality</p>
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Routing</p>
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Authentication</p>
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Ordering flow</p>
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Payment flow</p>
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Cart functionality</p>
+        <p class="flex items-center gap-2 text-sm text-coffee-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5e7029" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> All existing components</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pages Updated -->
+  <section class="mb-16">
+    <div class="mb-6 flex items-center gap-3">
+      <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-coffee-800/10 text-coffee-700">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+      </div>
+      <h2 class="font-display text-2xl font-bold text-coffee-800 sm:text-3xl">Pages Updated</h2>
+    </div>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-xl border bg-white p-5 text-center"><h3 class="font-display text-sm font-bold text-coffee-800">Home</h3><p class="mt-1 text-xs text-coffee-400">Hero, trust bar, signature dishes, popular slider, coffee ceremony, story, features, testimonials, gallery, FAQ, CTA, contact info</p></div>
+      <div class="rounded-xl border bg-white p-5 text-center"><h3 class="font-display text-sm font-bold text-coffee-800">Order Online</h3><p class="mt-1 text-xs text-coffee-400">Search, diet filters, category pills, redesigned menu cards</p></div>
+      <div class="rounded-xl border bg-white p-5 text-center"><h3 class="font-display text-sm font-bold text-coffee-800">Reservations</h3><p class="mt-1 text-xs text-coffee-400">Party size selector, date/time picker, success state</p></div>
+      <div class="rounded-xl border bg-white p-5 text-center"><h3 class="font-display text-sm font-bold text-coffee-800">Catering</h3><p class="mt-1 text-xs text-coffee-400">Event type selector, quote form, success state</p></div>
+      <div class="rounded-xl border bg-white p-5 text-center"><h3 class="font-display text-sm font-bold text-coffee-800">Our Story</h3><p class="mt-1 text-xs text-coffee-400">Reduced image heights, values grid, stats band</p></div>
+      <div class="rounded-xl border bg-white p-5 text-center"><h3 class="font-display text-sm font-bold text-coffee-800">Contact</h3><p class="mt-1 text-xs text-coffee-400">Contact info, map embed, message form</p></div>
+      <div class="rounded-xl border bg-white p-5 text-center"><h3 class="font-display text-sm font-bold text-coffee-800">Track Order</h3><p class="mt-1 text-xs text-coffee-400">Tracking input, order status display</p></div>
+      <div class="rounded-xl border bg-white p-5 text-center"><h3 class="font-display text-sm font-bold text-coffee-800">Checkout</h3><p class="mt-1 text-xs text-coffee-400">Step indicator, fulfillment selector, order flow</p></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-coffee-800 py-10 text-center text-white">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6">
+    <div class="flex items-center justify-center gap-2.5">
+      <div class="flex h-9 w-9 items-center justify-center rounded-full gold-gradient">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4a3825" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg>
+      </div>
+      <span class="font-display text-base font-bold">First Cup Ethiopian</span>
+    </div>
+    <p class="mt-4 text-sm text-white/40">UI/UX Refinement Summary — All visual improvements applied while preserving existing functionality.</p>
+  </div>
+</footer>
+
+</body>
+</html>

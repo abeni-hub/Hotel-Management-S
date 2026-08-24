@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | First Cup Ethiopian</title>
+<meta name="description" content="Complete your order.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          coffee: { 50:'#f7f5f0',100:'#ede8de',200:'#dccfc0',300:'#c6b09a',400:'#a98a6e',500:'#8a6a4f',600:'#6f5238',700:'#4a3825',800:'#3a2a1a',900:'#2d1f12' },
+          gold: { 400:'#e9a923',500:'#c8841a',600:'#a36414' },
+          olive: { 500:'#5e7029',600:'#4a5820' },
+        },
+        fontFamily: {
+          display: ['Playfair Display','Georgia','serif'],
+          body: ['Open Sans','system-ui','sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  body { font-family: 'Open Sans', system-ui, sans-serif; }
+  .font-display { font-family: 'Playfair Display', Georgia, serif; }
+  .glass { background: rgba(255,255,255,0.88); backdrop-filter: blur(20px) saturate(140%); -webkit-backdrop-filter: blur(20px) saturate(140%); }
+  .glass-dark { background: rgba(45,31,18,0.6); backdrop-filter: blur(20px); }
+  .gold-gradient { background: linear-gradient(135deg, #e9a923, #a36414); }
+  .text-gold-gradient { background: linear-gradient(135deg, #e9a923, #a36414); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+  .bg-grain { background-image: radial-gradient(rgba(74,56,37,0.025) 1px, transparent 1px); background-size: 24px 24px; }
+  html { scroll-behavior: smooth; }
+  ::selection { background-color: rgba(233,169,35,0.25); }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #ede8de; }
+  ::-webkit-scrollbar-thumb { background: rgba(74,56,37,0.3); border-radius: 999px; }
+  .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  @keyframes fade-up { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes bounce-slow { 0%,100% { transform:translateY(0); } 50% { transform:translateY(8px); } }
+  .animate-bounce-slow { animation: bounce-slow 2s ease-in-out infinite; }
+</style>
+</head>
+<body class="bg-stone-50 text-coffee-900 antialiased">
+
+
+  <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar" style="background:transparent;">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 py-3" id="nav-inner">
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="flex h-9 w-9 items-center justify-center rounded-full gold-gradient transition-transform group-hover:scale-110">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg>
+        </div>
+        <div class="flex flex-col leading-none">
+          <span class="font-display text-base font-bold tracking-tight transition-colors duration-300" id="logo-text" style="color:white;">First Cup</span>
+          <span class="text-[9px] uppercase tracking-[0.2em] transition-colors duration-300" id="logo-sub" style="color:rgba(255,255,255,0.6);">Ethiopian</span>
+        </div>
+      </a>
+      <div class="hidden items-center gap-0.5 lg:flex" id="nav-links">
+        <a href="index.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Home</a><a href="order.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Order Online</a><a href="reservations.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Reservations</a><a href="catering.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Catering</a><a href="story.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Our Story</a><a href="contact.html" class="relative px-4 py-2 text-sm font-medium rounded-full transition-colors duration-300 text-white/70 hover:text-white">Contact</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <button class="relative flex h-9 w-9 items-center justify-center rounded-full glass text-white transition-colors hover:bg-white/20" aria-label="Open cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </button>
+        <a href="order.html" class="hidden sm:flex items-center rounded-full bg-coffee-800 px-5 py-2 text-sm font-semibold text-white hover:bg-coffee-700 transition-all">Order Now</a>
+      </div>
+    </nav>
+  </header>
+  <script>
+    (function(){
+      var navbar = document.getElementById('navbar');
+      var navInner = document.getElementById('nav-inner');
+      var logoText = document.getElementById('logo-text');
+      var logoSub = document.getElementById('logo-sub');
+      var navLinks = document.getElementById('nav-links');
+      function onScroll(){
+        var scrolled = window.scrollY > 16;
+        if(scrolled){
+          navbar.style.background = 'rgba(255,255,255,0.88)';
+          navbar.style.backdropFilter = 'blur(20px) saturate(140%)';
+          navbar.style.boxShadow = 'none';
+          navInner.style.paddingTop = '0.375rem';
+          navInner.style.paddingBottom = '0.375rem';
+          if(logoText){ logoText.style.color = '#4a3825'; }
+          if(logoSub){ logoSub.style.color = '#8a6a4f'; }
+          if(navLinks){
+            navLinks.querySelectorAll('a').forEach(function(a){
+              if(a.classList.contains('bg-coffee-800')){ a.style.color='white'; a.style.background='#4a3825'; }
+              else { a.style.color = 'rgba(74,56,37,0.6)'; a.style.background='transparent'; }
+            });
+          }
+        } else {
+          navbar.style.background = 'transparent';
+          navbar.style.backdropFilter = 'none';
+          navInner.style.paddingTop = '0.75rem';
+          navInner.style.paddingBottom = '0.75rem';
+          if(logoText){ logoText.style.color = 'white'; }
+          if(logoSub){ logoSub.style.color = 'rgba(255,255,255,0.6)'; }
+          if(navLinks){
+            navLinks.querySelectorAll('a').forEach(function(a){
+              if(a.classList.contains('bg-coffee-800')){ a.style.color='white'; a.style.background='rgba(255,255,255,0.15)'; }
+              else { a.style.color = 'rgba(255,255,255,0.7)'; a.style.background='transparent'; }
+            });
+          }
+        }
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+  
+
+<div class="min-h-screen bg-grain pt-24">
+  <div class="mx-auto max-w-4xl px-4 py-10 sm:px-6">
+    <h1 class="mb-8 font-display text-3xl font-bold text-coffee-800 sm:text-4xl">Checkout</h1>
+    <div class="mb-10 flex items-center justify-between">
+      <div class="flex flex-1 items-center"><div class="flex flex-col items-center gap-1"><div class="flex h-10 w-10 items-center justify-center rounded-full border-2 transition-all bg-coffee-800 border-transparent text-white">1</div><span class="text-[10px] font-medium text-coffee-800">Fulfillment</span></div><div class="mx-2 h-0.5 flex-1 rounded bg-coffee-200"></div></div><div class="flex flex-1 items-center"><div class="flex flex-col items-center gap-1"><div class="flex h-10 w-10 items-center justify-center rounded-full border-2 transition-all border-coffee-200 bg-white text-coffee-400">2</div><span class="text-[10px] font-medium text-coffee-400">Your Info</span></div><div class="mx-2 h-0.5 flex-1 rounded bg-coffee-200"></div></div><div class="flex flex-1 items-center"><div class="flex flex-col items-center gap-1"><div class="flex h-10 w-10 items-center justify-center rounded-full border-2 transition-all border-coffee-200 bg-white text-coffee-400">3</div><span class="text-[10px] font-medium text-coffee-400">Address</span></div><div class="mx-2 h-0.5 flex-1 rounded bg-coffee-200"></div></div><div class="flex flex-1 items-center"><div class="flex flex-col items-center gap-1"><div class="flex h-10 w-10 items-center justify-center rounded-full border-2 transition-all border-coffee-200 bg-white text-coffee-400">4</div><span class="text-[10px] font-medium text-coffee-400">Payment</span></div><div class="mx-2 h-0.5 flex-1 rounded bg-coffee-200"></div></div><div class="flex flex-1 items-center"><div class="flex flex-col items-center gap-1"><div class="flex h-10 w-10 items-center justify-center rounded-full border-2 transition-all border-coffee-200 bg-white text-coffee-400">5</div><span class="text-[10px] font-medium text-coffee-400">Review</span></div></div>
+    </div>
+    <div class="rounded-2xl border bg-white p-6 sm:p-8">
+      <h2 class="mb-6 font-display text-xl font-bold text-coffee-800">How would you like your order?</h2>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <button onclick="setFulfillment('pickup')" class="flex flex-col items-center gap-3 rounded-2xl border-2 p-6 text-center transition-all border-gold-400 bg-gold-400/5" id="f-pickup"><span class="text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2 2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></svg></span><div><p class="font-display text-lg font-bold text-coffee-800">Pickup</p><p class="text-sm text-coffee-400">Ready in ~25 min</p></div></button>
+        <button onclick="setFulfillment('delivery')" class="flex flex-col items-center gap-3 rounded-2xl border-2 p-6 text-center transition-all border-coffee-200 hover:border-gold-400/50" id="f-delivery"><span class="text-coffee-700"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.36 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span><div><p class="font-display text-lg font-bold text-coffee-800">Delivery</p><p class="text-sm text-coffee-400">35–50 min • $4.99 fee</p></div></button>
+      </div>
+    </div>
+    <div class="mt-8 flex items-center justify-between"><div></div><button onclick="alert('This is a static preview. In the live app, the checkout flows through all 5 steps.')" class="rounded-full bg-coffee-800 px-8 py-3 text-base font-semibold text-white hover:bg-coffee-700 transition-all">Continue</button></div>
+  </div>
+</div>
+
+
+  <footer class="relative overflow-hidden bg-coffee-800 text-white">
+    <div class="absolute inset-0 bg-grain opacity-20"></div>
+    <div class="relative border-b border-white/10">
+      <div class="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 md:grid-cols-2 md:items-center">
+        <div>
+          <h3 class="font-display text-2xl font-bold md:text-3xl">Join the First Cup Family</h3>
+          <p class="mt-2 text-white/70">Exclusive offers, new dishes, and coffee ceremony invitations.</p>
+        </div>
+        <form class="flex gap-3" onsubmit="event.preventDefault(); this.querySelector('input').value=''; alert('Subscribed!');">
+          <input type="email" placeholder="your@email.com" required class="flex-1 rounded-md border border-white/20 bg-white/5 px-3 py-2 text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-gold-400">
+          <button type="submit" class="shrink-0 rounded-full bg-white px-5 py-2 font-semibold text-coffee-800 hover:bg-white/90 transition-all">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="relative mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <div class="flex h-9 w-9 items-center justify-center rounded-full gold-gradient">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4a3825" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2h6"/></svg>
+          </div>
+          <div class="flex flex-col leading-none"><span class="font-display text-base font-bold">First Cup</span><span class="text-[9px] uppercase tracking-[0.2em] text-white/50">Ethiopian</span></div>
+        </div>
+        <p class="mt-4 text-sm text-white/60">Bringing the warmth, hospitality, and bold flavors of Ethiopia to your table.</p>
+      </div>
+      <div>
+        <h4 class="font-display text-sm font-bold uppercase tracking-wider text-gold-400">Explore</h4>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="order.html" class="text-white/60 hover:text-gold-400">Order Online</a></li>
+          <li><a href="reservations.html" class="text-white/60 hover:text-gold-400">Reservations</a></li>
+          <li><a href="catering.html" class="text-white/60 hover:text-gold-400">Catering & Events</a></li>
+          <li><a href="story.html" class="text-white/60 hover:text-gold-400">Our Story</a></li>
+          <li><a href="track.html" class="text-white/60 hover:text-gold-400">Track Your Order</a></li>
+          <li><a href="contact.html" class="text-white/60 hover:text-gold-400">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-sm font-bold uppercase tracking-wider text-gold-400">Visit Us</h4>
+        <ul class="mt-4 space-y-3 text-sm text-white/60">
+          <li class="flex items-start gap-2.5"><span class="mt-0.5 shrink-0 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span> 1247 Washington Ave, Minneapolis, MN 55401</li>
+          <li class="flex items-center gap-2.5"><span class="shrink-0 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span> <a href="tel:+16125550148" class="hover:text-gold-400">(612) 555-0148</a></li>
+          <li class="flex items-center gap-2.5"><span class="shrink-0 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span> <a href="mailto:hello@firstcupethiopian.com" class="hover:text-gold-400">hello@firstcupethiopian.com</a></li>
+          <li class="flex items-start gap-2.5"><span class="mt-0.5 shrink-0 text-gold-400"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span> <span>Mon–Thu: 11am–9pm<br>Fri–Sat: 11am–10pm<br>Sun: 10am–8pm</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-display text-sm font-bold uppercase tracking-wider text-gold-400">Information</h4>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Privacy Policy</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Terms of Service</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Accessibility</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Careers</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Gift Cards</a></li>
+          <li><a href="#" class="text-white/60 hover:text-gold-400">Rewards Program</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="relative border-t border-white/10">
+      <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-white/40 sm:flex-row sm:px-6">
+        <p>© 2026 First Cup Ethiopian Restaurant. All rights reserved.</p>
+        <p>Crafted with warmth, served with hospitality.</p>
+      </div>
+    </div>
+  </footer>
+  
+<script>function setFulfillment(type){document.getElementById('f-pickup').className='flex flex-col items-center gap-3 rounded-2xl border-2 p-6 text-center transition-all '+(type==='pickup'?'border-gold-400 bg-gold-400/5':'border-coffee-200 hover:border-gold-400/50');document.getElementById('f-delivery').className='flex flex-col items-center gap-3 rounded-2xl border-2 p-6 text-center transition-all '+(type==='delivery'?'border-gold-400 bg-gold-400/5':'border-coffee-200 hover:border-gold-400/50');}</script>
+</body></html>
